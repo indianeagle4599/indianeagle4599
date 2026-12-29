@@ -24,7 +24,7 @@ I work across the full path from **data preparation and experimentation to evalu
 
 ## Selected work
 
-- **[AudioBench](https://hiteshgoyal.me/projects/?slug=audiobench)** — speech-model evaluation workbench with dataset curation, local/cloud job orchestration, persistent results, and layered performance analysis
+- **[AudioBench](https://hiteshgoyal.me/projects/audiobench/)** — speech-model evaluation workbench with dataset curation, local/cloud job orchestration, persistent results, and layered performance analysis
 - **[AfterSight / Media Search Engine](https://github.com/indianeagle4599/Media-Search-Engine)** — multimodal media retrieval across semantic, OCR, contextual, metadata, and chronological signals
 - **[Pixtyle](https://github.com/indianeagle4599/Pixtyle)** — image/video stylisation using classical CV, DSP, NumPy/PyTorch backends, and GPU acceleration
 - **[OS Toolkit](https://github.com/indianeagle4599/os-toolkit)** — filesystem analysis, safe transfer tooling, concurrency, and repeatable performance benchmarking
